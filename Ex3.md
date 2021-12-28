@@ -51,4 +51,40 @@ A3 - (2, 8.182236568942237)
 
 A4 - (6, 8.071366078651435)
 
-A5- (40, 9.291743173960954
+A5- (40, 9.291743173960954)
+
+EX3:
+
+def TSP(self, node_lst: List[int]) -> (List[int], float):
+
+Finds the shortest path that visits all the nodes in the list
+:param node_lst: A list of nodes id's
+:return: A list of the nodes id's in the path, and the overall distance
+def centerPoint(self) -> (int, float):
+
+Finds the node that has the shortest distance to it's farthest node.
+:return: The nodes id, min-maximum distance
+
+Ex2:
+public List<NodeData> shortestPath(int src, int dest) {
+        var max = 1 + maxNodeID();
+        var path = new int[max];
+        var dist = new double[max];
+        dijkstra(src, path, dist);
+
+        if (dist[dest] == -1) {
+            return  null;
+        }
+
+        List<NodeData> p = new ArrayList<>();
+        var curr = dest;
+        while (curr != src) {
+            p.add(g.getNode(curr));
+            curr = path[curr];
+        }
+
+        p.add(g.getNode(src));
+
+        Collections.reverse(p);
+        return p;
+    }
